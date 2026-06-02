@@ -1,0 +1,6 @@
+{
+  "name": "Weather Dashboard",
+  "description": "A dark-themed, highly responsive weather dashboard. Integrates Gemini Search Grounding for real-time alerts, current assessments, and forecast indexing. Backed by synchronized cloud-synchronized favorites.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

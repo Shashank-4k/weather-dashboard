@@ -1,0 +1,31 @@
+{
+  "entities": {
+    "UserFavorite": {
+      "title": "UserFavorite",
+      "description": "A saved favorite city for a specific user to synchronize across devices.",
+      "type": "object",
+      "properties": {
+        "cityName": {
+          "type": "string",
+          "description": "The name of the city (e.g., Tokyo, London)."
+        },
+        "country": {
+          "type": "string",
+          "description": "The country code or country name of the city."
+        },
+        "addedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The ISO timestamp when the city was favorited."
+        }
+      },
+      "required": ["cityName", "addedAt"]
+    }
+  },
+  "firestore": {
+    "users/{userId}/favorites/{cityId}": {
+      "schema": "UserFavorite",
+      "description": "Collection of favorite cities saved by a user to be synced across devices."
+    }
+  }
+}
